@@ -1,0 +1,30 @@
+{
+ "net": "rosids",
+ "test_benign_attack_by_seed": [
+  [
+   17041,
+   48377
+  ],
+  [
+   17041,
+   48377
+  ],
+  [
+   17041,
+   48377
+  ]
+ ],
+ "admitted": true,
+ "dev_fit": {
+  "rows": 25627,
+  "attack": 10000,
+  "after_dedup": 20761,
+  "attack_after": 9923
+ },
+ "dev_eval": {
+  "rows": 36878,
+  "attack": 15000,
+  "after_dedup": 29844,
+  "attack_after": 14823
+ }
+}

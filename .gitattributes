@@ -1,0 +1,4 @@
+# keep every byte: SHA256SUMS.txt is checked by check_release.py
+* -text
+*.jsonl linguist-generated
+*.json linguist-generated

@@ -1,0 +1,30 @@
+{
+ "net": "lspr6",
+ "test_benign_attack_by_seed": [
+  [
+   248727,
+   8944
+  ],
+  [
+   248700,
+   8944
+  ],
+  [
+   248674,
+   8944
+  ]
+ ],
+ "admitted": true,
+ "dev_fit": {
+  "rows": 45633,
+  "attack": 5633,
+  "after_dedup": 45564,
+  "attack_after": 5611
+ },
+ "dev_eval": {
+  "rows": 67886,
+  "attack": 7886,
+  "after_dedup": 67750,
+  "attack_after": 7844
+ }
+}

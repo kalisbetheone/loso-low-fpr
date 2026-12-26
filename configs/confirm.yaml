@@ -1,0 +1,6 @@
+# the analysis plan: the four CICFlowMeter-style networks are sources, the others are new targets (tools/ext_confirm.py)
+pack_dir: data/ext-data
+include_ttl: false
+networks: [cic17, hikari, insdn, usb]
+targets: [cupid, rosids, lspr6]
+mask_dir: c2/phase9/masks

@@ -1,0 +1,5 @@
+# Configuration read by lono.common.load_exp (override the path with the LONO_EXP environment variable).
+
+pack_dir: data/lono-data   # data pack built by lono.prepare_data; relative to the code root, or absolute
+include_ttl: false         # TTL features are excluded
+networks: [unsw, ton, bot, cic18]

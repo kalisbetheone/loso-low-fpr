@@ -1,0 +1,30 @@
+{
+ "net": "cupid",
+ "test_benign_attack_by_seed": [
+  [
+   26976,
+   29314
+  ],
+  [
+   26976,
+   29280
+  ],
+  [
+   26976,
+   29194
+  ]
+ ],
+ "admitted": true,
+ "dev_fit": {
+  "rows": 28673,
+  "attack": 10000,
+  "after_dedup": 23236,
+  "attack_after": 6101
+ },
+ "dev_eval": {
+  "rows": 41143,
+  "attack": 15000,
+  "after_dedup": 32194,
+  "attack_after": 8547
+ }
+}

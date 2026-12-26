@@ -1,0 +1,6 @@
+# E6: four networks outside the NF-v3 family (tools/ext_prepare.py)
+pack_dir: data/ext-data
+include_ttl: false
+networks: [cic17, hikari, insdn, usb]
+targets: [cic17, hikari, insdn, usb]
+mask_dir: c2/phase6/masks

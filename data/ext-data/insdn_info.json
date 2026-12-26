@@ -1,0 +1,46 @@
+{
+ "rows_read": 343889,
+ "rows_kept": 343889,
+ "classes": {
+  "DDoS": 121942,
+  "Probe": 98129,
+  "BENIGN": 68424,
+  "DoS": 53616,
+  "BFA": 1405,
+  "Web-Attack": 192,
+  "BOTNET": 164,
+  "U2R": 17
+ },
+ "splits": {
+  "dev_fit": {
+   "BENIGN": 17106,
+   "BFA": 200,
+   "BOTNET": 41,
+   "DDoS": 4427,
+   "DoS": 1946,
+   "Probe": 3562,
+   "U2R": 5,
+   "Web-Attack": 48
+  },
+  "dev_eval": {
+   "BENIGN": 23948,
+   "BFA": 300,
+   "BOTNET": 58,
+   "DDoS": 6640,
+   "DoS": 2920,
+   "Probe": 5343,
+   "U2R": 6,
+   "Web-Attack": 68
+  },
+  "test": {
+   "BENIGN": 27370,
+   "BFA": 905,
+   "BOTNET": 65,
+   "DDoS": 110875,
+   "DoS": 48750,
+   "Probe": 89224,
+   "U2R": 6,
+   "Web-Attack": 76
+  }
+ }
+}

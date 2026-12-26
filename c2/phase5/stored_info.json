@@ -1,0 +1,94 @@
+{
+ "unsw": {
+  "classes": [
+   "Analysis",
+   "Backdoor",
+   "DoS",
+   "Exploits",
+   "Fuzzers",
+   "Generic",
+   "Reconnaissance",
+   "Shellcode"
+  ],
+  "counts": [
+   408,
+   2234,
+   2797,
+   20136,
+   15870,
+   9272,
+   8096,
+   1154
+  ],
+  "dominant": "Exploits",
+  "matched_groups": [
+   "backdoor",
+   "dos",
+   "recon"
+  ],
+  "unseen": [
+   "Analysis",
+   "Exploits",
+   "Fuzzers",
+   "Generic",
+   "Shellcode",
+   "Worms"
+  ],
+  "rows": {
+   "P2": [
+    144709,
+    46026
+   ],
+   "P2c": [
+    144706,
+    46023
+   ]
+  }
+ },
+ "ton": {
+  "classes": [
+   "Backdoor",
+   "ddos",
+   "dos",
+   "injection",
+   "mitm",
+   "password",
+   "ransomware",
+   "scanning",
+   "xss"
+  ],
+  "counts": [
+   1084,
+   22691,
+   1119,
+   2147,
+   396,
+   8911,
+   407,
+   7619,
+   15626
+  ],
+  "dominant": "ddos",
+  "matched_groups": [
+   "backdoor",
+   "bruteforce",
+   "dos",
+   "recon",
+   "web"
+  ],
+  "unseen": [
+   "mitm",
+   "ransomware"
+  ],
+  "rows": {
+   "P2": [
+    24874,
+    26534
+   ],
+   "P2c": [
+    23537,
+    25201
+   ]
+  }
+ }
+}

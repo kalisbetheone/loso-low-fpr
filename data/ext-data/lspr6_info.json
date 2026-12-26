@@ -1,0 +1,22 @@
+{
+ "rows_read": 4087527,
+ "rows_kept": 4084828,
+ "classes": {
+  "BENIGN": 4062296,
+  "Attack": 22532
+ },
+ "splits": {
+  "dev_fit": {
+   "Attack": 5633,
+   "BENIGN": 40000
+  },
+  "dev_eval": {
+   "Attack": 7886,
+   "BENIGN": 60000
+  },
+  "test": {
+   "Attack": 9013,
+   "BENIGN": 1000000
+  }
+ }
+}

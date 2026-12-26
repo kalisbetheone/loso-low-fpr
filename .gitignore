@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+# datasets and arrays built from them
+data/ext/
+*.npy
+*.parquet
+/thresh_pkg/
+/nolen_pkg/
